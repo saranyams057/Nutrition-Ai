@@ -1,0 +1,5 @@
+flask==3.0.3
+ibm-watsonx-ai==1.1.8
+requests==2.32.3
+pillow==11.0.0
+python-dotenv==1.0.1
